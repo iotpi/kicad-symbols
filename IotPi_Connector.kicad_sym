@@ -1373,7 +1373,7 @@
 			)
 		)
 		(property "Value" "HR911130A"
-			(at 9.8589 -30.5047 0)
+			(at -10.16 -30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2479,6 +2479,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -26.67) (xy 3.175 -26.67) (xy 3.175 -25.781)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -28.067) (xy -2.54 -26.797)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -1.9642 17.1379) (xy -1.9642 17.7729) (xy -0.0592 17.7729)
 				)
 				(stroke
@@ -3028,30 +3052,6 @@
 			(rectangle
 				(start 0 -22.733)
 				(end 0.508 -24.257)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -26.67) (xy 3.175 -26.67) (xy 3.175 -25.781)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -27.94) (xy 0 -26.67)
-				)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -5229,9 +5229,9 @@
 				)
 			)
 			(pin passive line
-				(at 0 -31.75 90)
+				(at -2.54 -31.75 90)
 				(length 3.81)
-				(name "SH"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5311,6 +5311,24 @@
 					)
 				)
 				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -31.75 90)
+				(length 3.81)
+				(name "SHIELD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SH"
 					(effects
 						(font
 							(size 1.27 1.27)
